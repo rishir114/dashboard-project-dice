@@ -3,9 +3,69 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Project-Dice</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+    <header>
+        <h1>Dashboard Project</h1>
+        <div class="datetime">
+            <span id="date">Date</span>
+            <span id="time">Time</span>
+        </div>
+    </header>
+
+    <div class="main-container">
+        
+        <aside class="sidebar">
+            <ul>
+                <li data-section="home">Home</li>
+                <li data-section="tasks">Daily Tasks</li>
+                <li data-section="goals">Goals</li>
+                <li data-section="journal">Journal</li>
+                <li data-section="settings">Settings</li>
+            </ul>
+        
+        </aside>
+
+        <main id="mainContent">
+            <section id="home">
+                <div class="home-top">
+                    <p id="greeting">
+                       Welcome User
+                    </p>
+
+                    <p id="quote">Qoute of the Day! Lorem ipsum dolor, sit amet consectetur adipisicing elit. Eveniet, eius quaerat corporis ea sapiente distinctio!
+                    </p>
+
+                </div>
+
+                <div id="project-info">“This dashboard helps you stay disciplined, track your progress, and focus on building a better future.”</div>
+
+                <div class="summaries">
+                    <div class="summary-card tasks-summary">
+                        <h3>Tasks</h3>
+                        <p>You have completed 5/10 tasks today</p>
+                    </div>
+                    <div class="summary-card goals-summary">
+                        <h3>Goals</h3>
+                        <p>2 active goals in progress</p>
+                    </div>
+                    <div class="summary-card journal-summary">
+                        <h3>Journal Your Thoughts</h3>
+                        <p></p>
+                    </div>
+                </div>
+                
+            
+            </section>
+       
+        </main>
+    </div>
     
+    
+
+    <script src="script.js"></script>
 </body>
 </html>
